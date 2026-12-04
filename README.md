@@ -23,12 +23,20 @@
 <a href="https://github.com/dheeraj0677"><img src="https://img.shields.io/badge/GitHub-0f172a?style=for-the-badge&logo=github&logoColor=38BDF8" alt="GitHub"/></a>
 &nbsp;
 <a href="https://github.com/dheeraj0677/Portfolio"><img src="https://img.shields.io/badge/Portfolio-0f172a?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Portfolio"/></a>
+&nbsp;
+<img src="https://komarev.com/ghpvc/?username=dheeraj0677&color=0284c7&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views"/>
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:090d16,100:0284c7&height=2&section=header"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:090d16,50:06b6d4,100:090d16&height=2&section=header&animation=fadeIn"/>
 
-<!-- ═══════════════ 2 · DEVELOPER COCKPIT ═══════════════ -->
+<!-- ═══════════════ 2 · ANIMATED TERMINAL & COCKPIT ═══════════════ -->
+
+<div align="center">
+<img src="./assets/developer-terminal.svg" alt="Animated Developer Terminal" width="100%"/>
+</div>
+
+<br/>
 
 ## ⚡ Developer Cockpit
 
@@ -169,6 +177,10 @@ Arduino-based smart queue monitoring system using IR sensors and a Wi-Fi module 
 &nbsp;
 <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dheeraj0677&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=38bdf8&text_color=e2e8f0" alt="Top Languages"/>
 
+<br/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=dheeraj0677&theme=tokyonight&hide_border=true&background=0F172A&stroke=0284C7&ring=38BDF8&fire=06B6D4&currStreakLabel=38BDF8" alt="GitHub Streak Stats"/>
+
 <br/><br/>
 
 *Automated daily via GitHub Actions*
@@ -224,7 +236,7 @@ Arduino-based smart queue monitoring system using IR sensors and a Wi-Fi module 
 
 <div align="center">
 
-*"Building practical software and intelligent hardware that solve real-world problems."*
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3500&pause=1200&color=7DD3FC&center=true&vCenter=true&width=700&height=30&lines=Building+practical+software+and+intelligent+hardware+that+solve+real-world+problems.;Always+open+to+meaningful+engineering+internships+%26+open-source+collaborations." alt="Footer Quote"/>
 
 <br/>
 
