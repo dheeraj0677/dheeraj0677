@@ -1,28 +1,28 @@
-<svg width="840" height="210" viewBox="0 0 840 210" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="840" height="225" viewBox="0 0 840 225" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="bgGrad" x1="0" y1="0" x2="840" y2="210" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#090d16"/>
-      <stop offset="50%" stop-color="#0f172a"/>
-      <stop offset="100%" stop-color="#0b1d33"/>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="840" y2="225" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090d12"/>
+      <stop offset="55%" stop-color="#0b1416"/>
+      <stop offset="100%" stop-color="#071a17"/>
     </linearGradient>
     <linearGradient id="borderGrad" x1="0" y1="0" x2="840" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0284c7" stop-opacity="0.7"/>
-      <stop offset="50%" stop-color="#06b6d4" stop-opacity="0.9"/>
-      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.7"/>
+      <stop offset="0%" stop-color="#059669" stop-opacity="0.75"/>
+      <stop offset="50%" stop-color="#34d399" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#14b8a6" stop-opacity="0.75"/>
     </linearGradient>
     <linearGradient id="scanGrad" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.85"/>
-      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#34d399" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0"/>
     </linearGradient>
   </defs>
 
   <!-- Outer card -->
-  <rect x="1" y="1" width="838" height="208" rx="12" fill="url(#bgGrad)" stroke="url(#borderGrad)" stroke-width="1.5"/>
+  <rect x="1" y="1" width="838" height="223" rx="12" fill="url(#bgGrad)" stroke="url(#borderGrad)" stroke-width="1.5"/>
 
   <!-- Top bar -->
-  <rect x="1" y="1" width="838" height="34" rx="12" fill="#111827"/>
-  <rect x="1" y="23" width="838" height="12" fill="#111827"/>
+  <rect x="1" y="1" width="838" height="34" rx="12" fill="#0d1317"/>
+  <rect x="1" y="23" width="838" height="12" fill="#0d1317"/>
   <line x1="1" y1="35" x2="839" y2="35" stroke="#1e293b" stroke-width="1"/>
 
   <!-- Traffic lights -->
@@ -31,52 +31,65 @@
   <circle cx="58" cy="18" r="5.5" fill="#10b981"/>
 
   <!-- Terminal title -->
-  <text x="420" y="22" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600">
-    dheeraj0677@vit-ap: ~/profile
+  <text x="410" y="22" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600">
+    dheeraj0677@vit-ap: ~/system-profile
   </text>
 
-  <!-- Live status pill -->
-  <rect x="650" y="8" width="174" height="20" rx="10" fill="#064e3b" fill-opacity="0.45" stroke="#10b981" stroke-opacity="0.5"/>
-  <circle cx="664" cy="18" r="4" fill="#10b981">
-    <animate attributeName="opacity" values="1;0.25;1" dur="1.6s" repeatCount="indefinite"/>
+  <!-- Live status pill with radar pulse -->
+  <rect x="646" y="8" width="178" height="20" rx="10" fill="#064e3b" fill-opacity="0.55" stroke="#34d399" stroke-opacity="0.55"/>
+  <circle cx="661" cy="18" r="6" fill="#34d399" fill-opacity="0.25">
+    <animate attributeName="r" values="4;7.5;4" dur="1.8s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.6;0.1;0.6" dur="1.8s" repeatCount="indefinite"/>
   </circle>
-  <text x="674" y="22" fill="#6ee7b7" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600">
+  <circle cx="661" cy="18" r="3.5" fill="#34d399"/>
+  <text x="673" y="22" fill="#a7f3d0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600">
     OPEN TO INTERNSHIPS
   </text>
 
   <!-- Animated scanline -->
-  <rect x="20" y="34" width="180" height="2" fill="url(#scanGrad)">
-    <animate attributeName="x" values="20;640;20" dur="4.5s" repeatCount="indefinite"/>
+  <rect x="20" y="34" width="190" height="2" fill="url(#scanGrad)">
+    <animate attributeName="x" values="20;630;20" dur="4.2s" repeatCount="indefinite"/>
   </rect>
 
-  <!-- Terminal lines -->
-  <text x="26" y="64" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="700">$</text>
-  <text x="42" y="64" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5">
-    cat developer.json
+  <!-- Terminal command -->
+  <text x="26" y="64" fill="#34d399" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="700">$</text>
+  <text x="42" y="64" fill="#f1f5f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5">
+    cat engineer.json
   </text>
 
+  <!-- JSON Lines -->
   <text x="26" y="90" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">
-    { <tspan fill="#7dd3fc">"name"</tspan>: <tspan fill="#a7f3d0">"Gopi Setty Lakshmi Dheeraj"</tspan>, <tspan fill="#7dd3fc">"degree"</tspan>: <tspan fill="#a7f3d0">"B.Tech CSE @ VIT-AP (8.43 CGPA)"</tspan>,
+    { <tspan fill="#5eead4">"name"</tspan>: <tspan fill="#ecfdf5">"Gopi Setty Lakshmi Dheeraj"</tspan>, <tspan fill="#5eead4">"degree"</tspan>: <tspan fill="#ecfdf5">"B.Tech CSE @ VIT-AP (8.43 CGPA)"</tspan>,
   </text>
 
   <text x="26" y="114" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">
-      <tspan fill="#7dd3fc">"stack"</tspan>: [<tspan fill="#fde68a">"Java"</tspan>, <tspan fill="#fde68a">"Python"</tspan>, <tspan fill="#fde68a">"TypeScript"</tspan>, <tspan fill="#fde68a">"React"</tspan>, <tspan fill="#fde68a">"Node.js"</tspan>, <tspan fill="#fde68a">"MongoDB"</tspan>, <tspan fill="#fde68a">"ESP32"</tspan>],
+      <tspan fill="#5eead4">"core"</tspan>: [<tspan fill="#fde68a">"Java"</tspan>, <tspan fill="#fde68a">"Python"</tspan>, <tspan fill="#fde68a">"TypeScript"</tspan>, <tspan fill="#fde68a">"React"</tspan>, <tspan fill="#fde68a">"Node.js"</tspan>, <tspan fill="#fde68a">"MongoDB"</tspan>, <tspan fill="#fde68a">"ESP32"</tspan>],
   </text>
 
   <text x="26" y="138" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">
-      <tspan fill="#7dd3fc">"certified"</tspan>: [<tspan fill="#c4b5fd">"Hedera HCDA"</tspan>, <tspan fill="#c4b5fd">"Hedera HCF"</tspan>, <tspan fill="#c4b5fd">"IBM Advanced GenAI"</tspan>],
+      <tspan fill="#5eead4">"credentials"</tspan>: [<tspan fill="#a7f3d0">"Hedera HCDA"</tspan>, <tspan fill="#a7f3d0">"Hedera HCF"</tspan>, <tspan fill="#a7f3d0">"IBM Advanced GenAI"</tspan>],
   </text>
 
   <text x="26" y="162" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">
-      <tspan fill="#7dd3fc">"focus"</tspan>: <tspan fill="#a7f3d0">"Full-Stack Web Systems, AI Applications &amp; Autonomous IoT"</tspan> }
+      <tspan fill="#5eead4">"focus"</tspan>: <tspan fill="#ecfdf5">"Full-Stack Platforms, AI Applications &amp; Autonomous IoT Systems"</tspan> }
   </text>
 
+  <!-- Subtle animated domain pills at bottom -->
+  <rect x="26" y="180" width="128" height="24" rx="6" fill="#064e3b" fill-opacity="0.4" stroke="#10b981" stroke-opacity="0.45"/>
+  <text x="90" y="196" text-anchor="middle" fill="#6ee7b7" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600">FULL-STACK WEB</text>
+
+  <rect x="166" y="180" width="116" height="24" rx="6" fill="#0f292e" fill-opacity="0.6" stroke="#14b8a6" stroke-opacity="0.45"/>
+  <text x="224" y="196" text-anchor="middle" fill="#5eead4" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600">APPLIED GEN-AI</text>
+
+  <rect x="294" y="180" width="126" height="24" rx="6" fill="#1e293b" fill-opacity="0.55" stroke="#34d399" stroke-opacity="0.4"/>
+  <text x="357" y="196" text-anchor="middle" fill="#a7f3d0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600">EMBEDDED &amp; IOT</text>
+
   <!-- Blinking cursor prompt -->
-  <text x="26" y="190" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="700">$</text>
-  <text x="42" y="190" fill="#34d399" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">
-    shipping clean code &amp; hardware prototypes...
+  <text x="444" y="196" fill="#34d399" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="700">$</text>
+  <text x="458" y="196" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">
+    ready to build &amp; ship
   </text>
-  <rect x="404" y="177" width="8" height="15" rx="1.5" fill="#38bdf8">
+  <rect x="626" y="184" width="7.5" height="14" rx="1.5" fill="#34d399">
     <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
   </rect>
 </svg>
