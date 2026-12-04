@@ -8,7 +8,7 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090d12,25:0a1f1c,55:065f46,85:059669,100:10b981&height=265&section=header&text=Lakshmi%20Dheeraj&fontSize=58&fontColor=ecfdf5&fontAlignY=35&desc=Full-Stack%20Developer%20%C2%B7%20AI%20%26%20IoT%20Builder%20%C2%B7%20CSE%20%40%20VIT-AP&descAlignY=58&descSize=18&animation=twinkling&font=Montserrat&stroke=34d399&strokeWidth=1"/>
+<img width="100%" src="./assets/hero-banner.svg" alt="Lakshmi Dheeraj Hero Banner"/>
 
 <br/>
 
@@ -38,7 +38,7 @@
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:090d12,50:10b981,100:090d12&height=2&section=header&animation=fadeIn"/>
+<img width="100%" src="./assets/divider.svg" alt="Divider"/>
 
 <!-- ═══════════════ 2 · ANIMATED TERMINAL & COCKPIT ═══════════════ -->
 
@@ -84,7 +84,7 @@ Comfortable across the entire stack—from C++/ESP32 hardware sensors to Node.js
 </tr>
 </table>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:090d12,50:14b8a6,100:090d12&height=2&section=header&animation=fadeIn"/>
+<img width="100%" src="./assets/divider.svg" alt="Divider"/>
 
 <!-- ═══════════════ 3 · ENGINEERING PILLARS & FOCUS ═══════════════ -->
 
@@ -123,7 +123,7 @@ Strengthening Data Structures & Algorithms in Java and Python alongside relation
 <br/><br/>
 </details>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:090d12,50:10b981,100:090d12&height=2&section=header&animation=fadeIn"/>
+<img width="100%" src="./assets/divider.svg" alt="Divider"/>
 
 <!-- ═══════════════ 4 · FLAGSHIP PROJECTS ═══════════════ -->
 
@@ -185,7 +185,7 @@ Arduino-based smart queue monitoring system using IR sensors and a Wi-Fi module 
 | 🔐 **Security & EdTech** | **Authentix** · **Syllabot** | [Authentix →](https://github.com/dheeraj0677/Authentix) · [Syllabot →](https://github.com/dheeraj0677/Syllabot) |
 | 🩺 **HealthTech** | **Ayu-Care** | [dheeraj0677/Ayu-Care →](https://github.com/dheeraj0677/Ayu-Care) |
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:090d12,50:14b8a6,100:090d12&height=2&section=header&animation=fadeIn"/>
+<img width="100%" src="./assets/divider.svg" alt="Divider"/>
 
 <!-- ═══════════════ 5 · TECH STACK ═══════════════ -->
 
@@ -211,19 +211,13 @@ Arduino-based smart queue monitoring system using IR sensors and a Wi-Fi module 
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:090d12,50:10b981,100:090d12&height=2&section=header&animation=fadeIn"/>
+<img width="100%" src="./assets/divider.svg" alt="Divider"/>
 
 <!-- ═══════════════ 6 · CONTRIBUTION OBSERVATORY ═══════════════ -->
 
 ## 🔭 Contribution Observatory
 
 <div align="center">
-
-<img height="170em" src="https://github-readme-stats.vercel.app/api?username=dheeraj0677&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0b1215&title_color=34d399&icon_color=10b981&text_color=e2e8f0" alt="GitHub Stats"/>
-&nbsp;
-<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dheeraj0677&layout=compact&theme=tokyonight&hide_border=true&bg_color=0b1215&title_color=34d399&text_color=e2e8f0" alt="Top Languages"/>
-
-<br/>
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=dheeraj0677&theme=tokyonight&hide_border=true&background=0B1215&stroke=059669&ring=34D399&fire=10B981&currStreakLabel=34D399" alt="GitHub Streak Stats"/>
 
@@ -245,7 +239,7 @@ Arduino-based smart queue monitoring system using IR sensors and a Wi-Fi module 
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:090d12,50:14b8a6,100:090d12&height=2&section=header&animation=fadeIn"/>
+<img width="100%" src="./assets/divider.svg" alt="Divider"/>
 
 <!-- ═══════════════ 7 · CERTIFICATIONS & HACKATHONS ═══════════════ -->
 
@@ -261,7 +255,7 @@ Arduino-based smart queue monitoring system using IR sensors and a Wi-Fi module 
 <tr><td>🚀 Program</td><td><b>Ignite India Program</b></td><td>Innovation & Entrepreneurship</td></tr>
 </table>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:090d12,50:10b981,100:090d12&height=2&section=header&animation=fadeIn"/>
+<img width="100%" src="./assets/divider.svg" alt="Divider"/>
 
 <!-- ═══════════════ 8 · EDUCATION & LEADERSHIP ═══════════════ -->
 
@@ -275,7 +269,7 @@ Arduino-based smart queue monitoring system using IR sensors and a Wi-Fi module 
 <dd><b>Intermediate</b> · Score: <b>90%</b> · Telangana, India</dd>
 </dl>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:090d12,50:14b8a6,100:090d12&height=2&section=header&animation=fadeIn"/>
+<img width="100%" src="./assets/divider.svg" alt="Divider"/>
 
 <!-- ═══════════════ 9 · CONNECT & FOOTER ═══════════════ -->
 
@@ -297,6 +291,6 @@ Open to **Software Engineering Internships**, **Full-Stack / AI collaborations**
 
 <br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:10b981,25:059669,50:065f46,75:0a1f1c,100:090d12&height=115&section=footer&fontSize=0&animation=twinkling"/>
+<img width="100%" src="./assets/footer-banner.svg" alt="Footer Banner"/>
 
 </div>

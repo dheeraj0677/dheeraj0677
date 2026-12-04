@@ -1,0 +1,17 @@
+<svg width="100%" viewBox="0 0 1200 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="footGrad" x1="0" y1="0" x2="1200" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="35%" stop-color="#065f46"/>
+      <stop offset="70%" stop-color="#0a1f1c"/>
+      <stop offset="100%" stop-color="#090d12"/>
+    </linearGradient>
+  </defs>
+  <path d="M0,38 Q300,0 600,34 T1200,26 L1200,120 L0,120 Z" fill="url(#footGrad)">
+    <animate attributeName="d"
+      values="M0,38 Q300,0 600,34 T1200,26 L1200,120 L0,120 Z;
+              M0,26 Q320,58 640,22 T1200,38 L1200,120 L0,120 Z;
+              M0,38 Q300,0 600,34 T1200,26 L1200,120 L0,120 Z"
+      dur="8s" repeatCount="indefinite"/>
+  </path>
+</svg>
