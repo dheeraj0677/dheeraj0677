@@ -52,7 +52,7 @@
 
 ## ⚡ Developer Cockpit
 
-> [!NOTE]
+> [!TIP]
 > **Gopi Setty Lakshmi Dheeraj** · Software Engineer · AI & IoT Builder
 >
 > 📍 **Base** · Kurnool / Amaravati, Andhra Pradesh, India
