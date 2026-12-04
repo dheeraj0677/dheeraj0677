@@ -1,0 +1,60 @@
+<svg width="840" height="175" viewBox="0 0 840 175" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="0" y2="175" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0d1418"/>
+      <stop offset="100%" stop-color="#080c10"/>
+    </linearGradient>
+    <linearGradient id="emeraldStroke" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0.35"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Card 1: Full-Stack Web -->
+  <rect x="2" y="4" width="268" height="167" rx="10" fill="url(#cardBg)" stroke="url(#emeraldStroke)" stroke-width="1.2"/>
+  <circle cx="24" cy="28" r="5" fill="#10b981">
+    <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/>
+  </circle>
+  <text x="38" y="32" fill="#ecfdf5" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="14" font-weight="700">Full-Stack Systems</text>
+  <line x1="18" y1="46" x2="252" y2="46" stroke="#1e293b" stroke-width="1"/>
+  <text x="18" y="68" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12">End-to-end web platforms with</text>
+  <text x="18" y="86" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12">interactive analytics &amp; REST APIs.</text>
+  <rect x="18" y="106" width="234" height="5" rx="2.5" fill="#1e293b"/>
+  <rect x="18" y="106" width="198" height="5" rx="2.5" fill="#10b981">
+    <animate attributeName="width" values="160;205;160" dur="4s" repeatCount="indefinite"/>
+  </rect>
+  <text x="18" y="132" fill="#5eead4" font-family="ui-monospace, monospace" font-size="11">React · TypeScript · Node.js</text>
+  <text x="18" y="150" fill="#6ee7b7" font-family="ui-monospace, monospace" font-size="11">MongoDB · Express · DBMS</text>
+
+  <!-- Card 2: Applied AI & Web3 -->
+  <rect x="286" y="4" width="268" height="167" rx="10" fill="url(#cardBg)" stroke="url(#emeraldStroke)" stroke-width="1.2"/>
+  <circle cx="308" cy="28" r="5" fill="#34d399">
+    <animate attributeName="opacity" values="0.35;1;0.35" dur="2.4s" repeatCount="indefinite"/>
+  </circle>
+  <text x="322" y="32" fill="#ecfdf5" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="14" font-weight="700">Applied AI &amp; Web3</text>
+  <line x1="302" y1="46" x2="536" y2="46" stroke="#1e293b" stroke-width="1"/>
+  <text x="302" y="68" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12">Conversational assistants, civic</text>
+  <text x="302" y="86" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12">tech, &amp; decentralized ledgers.</text>
+  <rect x="302" y="106" width="234" height="5" rx="2.5" fill="#1e293b"/>
+  <rect x="302" y="106" width="185" height="5" rx="2.5" fill="#34d399">
+    <animate attributeName="width" values="150;195;150" dur="4.5s" repeatCount="indefinite"/>
+  </rect>
+  <text x="302" y="132" fill="#5eead4" font-family="ui-monospace, monospace" font-size="11">Python · IBM GenAI · LLMs</text>
+  <text x="302" y="150" fill="#6ee7b7" font-family="ui-monospace, monospace" font-size="11">Hedera HCDA · Hedera HCF</text>
+
+  <!-- Card 3: Embedded & IoT -->
+  <rect x="570" y="4" width="268" height="167" rx="10" fill="url(#cardBg)" stroke="url(#emeraldStroke)" stroke-width="1.2"/>
+  <circle cx="592" cy="28" r="5" fill="#14b8a6">
+    <animate attributeName="opacity" values="1;0.35;1" dur="2.1s" repeatCount="indefinite"/>
+  </circle>
+  <text x="606" y="32" fill="#ecfdf5" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="14" font-weight="700">Autonomous IoT</text>
+  <line x1="586" y1="46" x2="820" y2="46" stroke="#1e293b" stroke-width="1"/>
+  <text x="586" y="68" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12">Real-time sensor telemetry, fire</text>
+  <text x="586" y="86" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12">suppression &amp; smart queues.</text>
+  <rect x="586" y="106" width="234" height="5" rx="2.5" fill="#1e293b"/>
+  <rect x="586" y="106" width="175" height="5" rx="2.5" fill="#14b8a6">
+    <animate attributeName="width" values="145;190;145" dur="3.8s" repeatCount="indefinite"/>
+  </rect>
+  <text x="586" y="132" fill="#5eead4" font-family="ui-monospace, monospace" font-size="11">Arduino · ESP32 · C / C++</text>
+  <text x="586" y="150" fill="#6ee7b7" font-family="ui-monospace, monospace" font-size="11">IR / Flame Sensors · Dashboards</text>
+</svg>
