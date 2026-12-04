@@ -23,8 +23,6 @@
 <a href="https://github.com/dheeraj0677"><img src="https://img.shields.io/badge/GitHub-0b1215?style=for-the-badge&logo=github&logoColor=34D399" alt="GitHub"/></a>
 &nbsp;
 <a href="https://github.com/dheeraj0677/Portfolio"><img src="https://img.shields.io/badge/Portfolio-0b1215?style=for-the-badge&logo=vercel&logoColor=34D399" alt="Portfolio"/></a>
-&nbsp;
-<img src="https://komarev.com/ghpvc/?username=dheeraj0677&color=059669&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views"/>
 
 <br/><br/>
 
@@ -94,6 +92,12 @@ Comfortable across the entire stack—from C++/ESP32 hardware sensors to Node.js
 
 <div align="center">
 <img src="./assets/engineering-pillars.svg" alt="Engineering Pillars" width="100%"/>
+</div>
+
+<br/>
+
+<div align="center">
+<img src="./assets/system-pipeline.svg" alt="End-to-End Engineering Pipeline" width="100%"/>
 </div>
 
 <br/>
